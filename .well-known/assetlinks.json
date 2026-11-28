@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.punto3m.tienda",
+        "sha256_cert_fingerprints": ["2E:B8:58:0C:67:75:BC:B7:B6:EF:C8:D7:85:0D:E8:9F:D0:73:DA:FA:1D:8C:4A:94:3E:08:F7:D8:63:72:BC:1C"]
+      }
+    }]
