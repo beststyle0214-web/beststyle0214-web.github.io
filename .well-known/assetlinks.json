@@ -1,8 +1,18 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.punto3m.tienda",
-        "sha256_cert_fingerprints": ["2E:B8:58:0C:67:75:BC:B7:B6:EF:C8:D7:85:0D:E8:9F:D0:73:DA:FA:1D:8C:4A:94:3E:08:F7:D8:63:72:BC:1C"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.punto3m.tienda",
+      "sha256_cert_fingerprints": ["2E:B8:58:0C:67:75:BC:B7:B6:EF:C8:D7:85:0D:E8:9F:D0:73:DA:FA:1D:8C:4A:94:3E:08:F7:D8:63:72:BC:1C"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.punto3m.gestor",
+      "sha256_cert_fingerprints": ["B0:5C:5E:12:83:A6:07:C0:A3:FD:46:09:62:D6:56:8B:F9:27:27:6A:1B:C2:13:9E:DA:B3:66:12:52:1A:C4:F1"]
+    }
+  }
+]
